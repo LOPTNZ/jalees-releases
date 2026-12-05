@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "29",
+          "date": "2026-12-05T15:00:59+00:00",
+          "localizedDescription": "الآيباد بتصميمه، التعليقات لكل المواقع، EPUB بتنسيق الكتاب، التحميلات والدفتر من جديد، وإصلاحات الاستبدال وأسماء الشخصيات وأول ظهور والدائرة",
+          "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.0-29/Jalees.ipa",
+          "size": 12469695,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "28",
           "date": "2026-12-04T16:37:24+00:00",
@@ -153,11 +162,11 @@
           "minOSVersion": "16.1"
         }
       ],
-      "version": "2.5.0",
-      "versionDate": "2026-12-04T16:37:24+00:00",
-      "versionDescription": "فحص كامل لكل الشاشات وعشرات الإصلاحات، المحمّلة، الحذف مع تراجع، التعليقات مع الفصول، سيرفرك أول، فتح أنعم للكتاب",
-      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.5.0-28/Jalees.ipa",
-      "size": 12043215
+      "version": "2.6.0",
+      "versionDate": "2026-12-05T15:00:59+00:00",
+      "versionDescription": "الآيباد بتصميمه، التعليقات لكل المواقع، EPUB بتنسيق الكتاب، التحميلات والدفتر من جديد، وإصلاحات الاستبدال وأسماء الشخصيات وأول ظهور والدائرة",
+      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.0-29/Jalees.ipa",
+      "size": 12469695
     }
   ],
   "news": []
