@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "30",
+          "date": "2026-12-05T18:19:40+00:00",
+          "localizedDescription": "إصلاح «تراجع»: يشتغل لين تختفي رسالته، وما يقول «تم التراجع» إلا إذا رجّع فعلًا، ومدته 8 ثواني",
+          "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.1-30/Jalees.ipa",
+          "size": 12472290,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "2.6.0",
           "buildVersion": "29",
           "date": "2026-12-05T15:00:59+00:00",
@@ -162,11 +171,11 @@
           "minOSVersion": "16.1"
         }
       ],
-      "version": "2.6.0",
-      "versionDate": "2026-12-05T15:00:59+00:00",
-      "versionDescription": "الآيباد بتصميمه، التعليقات لكل المواقع، EPUB بتنسيق الكتاب، التحميلات والدفتر من جديد، وإصلاحات الاستبدال وأسماء الشخصيات وأول ظهور والدائرة",
-      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.0-29/Jalees.ipa",
-      "size": 12469695
+      "version": "2.6.1",
+      "versionDate": "2026-12-05T18:19:40+00:00",
+      "versionDescription": "إصلاح «تراجع»: يشتغل لين تختفي رسالته، وما يقول «تم التراجع» إلا إذا رجّع فعلًا، ومدته 8 ثواني",
+      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.1-30/Jalees.ipa",
+      "size": 12472290
     }
   ],
   "news": []
