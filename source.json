@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.6.3",
+          "buildVersion": "32",
+          "date": "2026-12-07T13:14:21+00:00",
+          "localizedDescription": "خط فاصل بين المشاهد في ملوك الروايات، مفتاح يمنع القواعد الثانية من تغيير نتيجة قاعدة، الردود على الردود في التعليقات، و«تم النسخ».",
+          "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.3-32/Jalees.ipa",
+          "size": 13019720,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "2.6.2",
           "buildVersion": "31",
           "date": "2026-12-07T09:50:32+00:00",
@@ -180,11 +189,11 @@
           "minOSVersion": "16.1"
         }
       ],
-      "version": "2.6.2",
-      "versionDate": "2026-12-07T09:50:32+00:00",
-      "versionDescription": "2.6.2: صفحة الشخصية والعلاقات من جديد مع خريطة الرواية، «معلومة» بأنواعها وألوانها، شريط التحديد بالصفحات، دائرة الوجه وصور من النت، معلومات NovelUpdates داخل «عن الرواية»، صفحة الاستبدال، الدفتر، إيقاف التحميل وإعادته، Ranobes.",
-      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.2-31/Jalees.ipa",
-      "size": 13002446
+      "version": "2.6.3",
+      "versionDate": "2026-12-07T13:14:21+00:00",
+      "versionDescription": "خط فاصل بين المشاهد في ملوك الروايات، مفتاح يمنع القواعد الثانية من تغيير نتيجة قاعدة، الردود على الردود في التعليقات، و«تم النسخ».",
+      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.3-32/Jalees.ipa",
+      "size": 13019720
     }
   ],
   "news": []
