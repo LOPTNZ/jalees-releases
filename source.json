@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "2.7.0",
+          "buildVersion": "33",
+          "date": "2026-12-24T04:22:21+00:00",
+          "localizedDescription": "مراجعة كاملة للتطبيق: خط بين المشاهد في كل الفصول، ترجمة أبلغ وبكلمات أقل، شجرة شخصيات من جديد، وين وصلنا وكم باقي، بحث بدون حرق، تحميل الرواية كاملة وجليس مقفل، قراءة صوتية بالحركات ونطق ثابت للأسماء، كتب EPUB بخطوطها وألوانها، ونسخة احتياطية كاملة.",
+          "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.7.0-33/Jalees.ipa",
+          "size": 14510700,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "2.6.3",
           "buildVersion": "32",
           "date": "2026-12-07T13:14:21+00:00",
@@ -189,11 +198,11 @@
           "minOSVersion": "16.1"
         }
       ],
-      "version": "2.6.3",
-      "versionDate": "2026-12-07T13:14:21+00:00",
-      "versionDescription": "خط فاصل بين المشاهد في ملوك الروايات، مفتاح يمنع القواعد الثانية من تغيير نتيجة قاعدة، الردود على الردود في التعليقات، و«تم النسخ».",
-      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.6.3-32/Jalees.ipa",
-      "size": 13019720
+      "version": "2.7.0",
+      "versionDate": "2026-12-24T04:22:21+00:00",
+      "versionDescription": "مراجعة كاملة للتطبيق: خط بين المشاهد في كل الفصول، ترجمة أبلغ وبكلمات أقل، شجرة شخصيات من جديد، وين وصلنا وكم باقي، بحث بدون حرق، تحميل الرواية كاملة وجليس مقفل، قراءة صوتية بالحركات ونطق ثابت للأسماء، كتب EPUB بخطوطها وألوانها، ونسخة احتياطية كاملة.",
+      "downloadURL": "https://github.com/LOPTNZ/jalees-releases/releases/download/v2.7.0-33/Jalees.ipa",
+      "size": 14510700
     }
   ],
   "news": []
